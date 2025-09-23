@@ -1,7 +1,7 @@
 import axios from 'axios';
 
-const API_KEY = 'a81a1fe7';
-const BASE_URL = 'http://www.omdbapi.com';
+const API_KEY = 'f796284c40b966e7c408ba57bcb20f04';
+const BASE_URL = 'https://api.themoviedb.org/3';
 
 export const fetchTrendingMovies = async () => {
   const res = await axios.get(`${BASE_URL}/trending/movie/day?api_key=${API_KEY}`);
